@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4Gems — a 4-letter word puzzle</title>
+<meta name="description" content="4Gems is a 4-letter word guessing game for iPhone and Android. Crack the secret word using Gem and Rock clues.">
+<style>
+  :root {
+    --ink: #2E4A8C;
+    --body: #465064;
+    --muted: #8792a6;
+    --line: #e3e7ef;
+    --card: #ffffff;
+    --bg1: #eaf2ff;
+    --bg2: #fdf1f6;
+    --gem: #e91e8c;
+    --rock: #ff9800;
+    --green: #2EA865;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #a9c4ff; --body: #c3cad8; --muted: #7d8798;
+      --line: #29303d; --card: #161b24; --bg1: #0e1219; --bg2: #171320;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--body);
+    background: linear-gradient(160deg, var(--bg1), var(--bg2));
+    min-height: 100vh;
+    padding: 0 20px;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 72px 0 56px; }
+  header { text-align: center; margin-bottom: 48px; }
+  h1 {
+    font-size: 52px; line-height: 1.05; margin: 0 0 12px;
+    color: var(--ink); letter-spacing: -1.5px; font-weight: 800;
+  }
+  .tag { font-size: 19px; color: var(--muted); margin: 0; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 18px; padding: 28px 30px; margin-bottom: 20px;
+  }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 1.4px;
+    color: var(--muted); margin: 0 0 16px; font-weight: 700;
+  }
+  .rule { display: flex; gap: 14px; align-items: baseline; margin-bottom: 12px; }
+  .rule:last-child { margin-bottom: 0; }
+  .icon { font-size: 20px; flex-shrink: 0; width: 26px; }
+  b.gem { color: var(--gem); }
+  b.rock { color: var(--rock); }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  li:last-child { margin-bottom: 0; }
+  footer {
+    text-align: center; margin-top: 40px; padding-top: 28px;
+    border-top: 1px solid var(--line); font-size: 15px; color: var(--muted);
+  }
+  a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: currentColor; }
+  @media (max-width: 480px) {
+    h1 { font-size: 40px; }
+    .wrap { padding: 48px 0 40px; }
+    .card { padding: 22px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>4Gems</h1>
+    <p class="tag">Crack the secret 4-letter word.</p>
+  </header>
+
+  <div class="card">
+    <h2>How to play</h2>
+    <p style="margin-top:0">I'm thinking of a <strong>4-letter word</strong> with no repeating
+    letters. Guess it. Every guess earns you clues:</p>
+    <div class="rule">
+      <span class="icon">💎</span>
+      <span><b class="gem">Gem</b> — right letter, right position</span>
+    </div>
+    <div class="rule">
+      <span class="icon">🪨</span>
+      <span><b class="rock">Rock</b> — right letter, wrong position</span>
+    </div>
+    <p style="margin-bottom:0">Keep going until you hit <strong>4 Gems</strong>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Features</h2>
+    <ul>
+      <li>Easy and Hard word pools, with stats tracked separately for each</li>
+      <li>Thousands of valid words from the ENABLE Scrabble list</li>
+      <li>Your game saves automatically — close the app and pick up where you left off</li>
+      <li>A hint button for when you're truly stuck</li>
+      <li>No ads, no accounts, no tracking</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Get it</h2>
+    <p style="margin:0">Available on the <strong>App Store</strong> for iPhone and iPad.
+    Coming soon to <strong>Google Play</strong>.</p>
+  </div>
+
+  <footer>
+    <p style="margin:0 0 6px"><a href="privacy.html">Privacy Policy</a></p>
+    <p style="margin:0">© 2026 Vanitha Kumar</p>
+  </footer>
+
+</div>
+</body>
+</html>
